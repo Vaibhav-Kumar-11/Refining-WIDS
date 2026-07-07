@@ -1,0 +1,31 @@
+{
+  "tfidf_lr": {
+    "accuracy": 0.873,
+    "f1": 0.8724899598393574,
+    "vocab_size": 5000
+  },
+  "bow_lr": {
+    "accuracy": 0.851,
+    "f1": 0.8478038815117467,
+    "vocab_size": 5000
+  },
+  "lstm": {
+    "accuracy": 0.8005,
+    "f1": 0.7903310562270099,
+    "vocab_size": 10000,
+    "epochs": 6
+  },
+  "visualization": {
+    "n_samples": 5000,
+    "original_dim": 5000,
+    "pca_dim": 50,
+    "reduction_pct": 99.0,
+    "variance_retained_pct": 10.10462095347395,
+    "silhouette_score": 0.054614704102277756
+  },
+  "stt": {
+    "model": "openai/whisper-tiny.en",
+    "n_samples": 73,
+    "wer_pct": 10.26086956521739
+  }
+}
